@@ -8,7 +8,7 @@ interface Props {
 const pageMeta = {
   impressum: {
     title: 'Impressum | Physio Athlete by Lea',
-    description: 'Impressum von Physio Athlete by Lea Kurbitz – Anbieterkennzeichnung gemäß § 5 TMG.',
+    description: 'Impressum von Physio Athlete by Lea Kurbitz – Anbieterkennzeichnung gemäß § 5 DDG.',
     path: '/impressum',
   },
   datenschutz: {
@@ -47,7 +47,7 @@ function Impressum() {
       </h1>
 
       <section className="mb-8">
-        <h2 className="font-heading font-semibold text-[var(--color-text-primary)] text-lg mb-3">Angaben gemäß § 5 TMG</h2>
+        <h2 className="font-heading font-semibold text-[var(--color-text-primary)] text-lg mb-3">Angaben gemäß § 5 DDG</h2>
         <p className="text-[var(--color-text-secondary)] leading-relaxed">
           Lea Kurbitz<br />
           Physio Athlete by Lea<br />
@@ -76,7 +76,7 @@ function Impressum() {
       <section className="mb-8">
         <h2 className="font-heading font-semibold text-[var(--color-text-primary)] text-lg mb-3">Haftung für Inhalte</h2>
         <p className="text-[var(--color-text-secondary)] leading-relaxed text-sm">
-          Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht unter der Verpflichtung, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+          Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht unter der Verpflichtung, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
         </p>
       </section>
 
